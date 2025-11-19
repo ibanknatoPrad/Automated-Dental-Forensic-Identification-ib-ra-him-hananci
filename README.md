@@ -219,55 +219,24 @@ The DENTEX dataset was developed as part of the MICCAI 2023 challenge and compri
 
 This research utilizes the DENTEX dataset (https://huggingface.co/datasets/ibrahimhamamci/DENTEX) under the CC-BY-NC-SA license for non-commercial research purposes. Users of this codebase must comply with the original dataset's licensing terms and provide appropriate attribution to the DENTEX creators.
 
-## 9. Future Research Directions
+## 9. Ethical Considerations and Limitations
 
-### 9.1 Technical Enhancements
-
-#### 9.1.1 Multi-Modal Integration
-- Combination of radiographs, 3D scans, and clinical photographs
-- Fusion of multiple imaging modalities for comprehensive analysis
-- Cross-modal learning for robust feature extraction
-
-#### 9.1.2 Advanced Architecture Development
-- Attention mechanisms for forensically relevant feature focus
-- Graph neural networks for spatial relationship modeling
-- Transformer architectures for sequence-based analysis
-
-#### 9.1.3 Uncertainty Quantification
-- Bayesian neural networks for confidence estimation
-- Monte Carlo dropout for uncertainty assessment
-- Calibrated probability outputs for decision support
-
-### 9.2 Forensic Integration
-
-#### 9.2.1 Protocol Compliance
-- ANSI/ADA forensic standard integration
-- International forensic protocol alignment
-- Medicolegal documentation requirements
-
-#### 9.2.2 Expert System Development
-- Human-AI collaboration interfaces
-- Expert knowledge integration
-- Decision support system enhancement
-
-## 10. Ethical Considerations and Limitations
-
-### 10.1 Data Privacy and Security
+### 9.1 Data Privacy and Security
 - Biometric data protection protocols
 - Secure chain of custody maintenance
 - Access control and audit mechanisms
 
-### 10.2 Validation Requirements
+### 9.2 Validation Requirements
 - Expert forensic oversight necessity
 - Legal admissibility considerations
 - Quality assurance protocols
 
-### 10.3 Bias Mitigation
+### 9.3 Bias Mitigation
 - Demographic fairness assessment
 - Population representation analysis
 - Algorithm transparency requirements
 
-## 11. Conclusion
+## 10. Conclusion
 
 This proof-of-concept implementation demonstrates the significant potential of automated dental forensic identification systems using deep learning methodologies. The Siamese Neural Network architecture with EfficientNet-B0 backbone provides a robust foundation for similarity learning in dental radiograph comparison tasks. While current limitations prevent operational deployment due to dataset constraints, the technical framework establishes essential groundwork for future development when appropriate forensic datasets become available.
 
