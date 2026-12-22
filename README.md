@@ -1,5 +1,10 @@
 # Automated Dental Forensic Identification: A Deep Learning Approach Using Siamese Neural Networks
 
+localt: 
+
+[<img width="2377" height="826" alt="image" src="https://github.com/user-attachments/assets/6f9eed8c-8bdb-43b9-9f4c-071fb5dc8dd0" />
+](https://huggingface.co/datasets/ibrahimhamamci/DENTEX)
+
 ## Abstract
 
 Forensic dental identification represents a critical component of medicolegal investigations, particularly in mass casualty events and unidentified remains cases. Traditional manual comparison methods suffer from subjectivity, time constraints, and scalability limitations. This work presents a proof-of-concept automated dental forensic identification system utilizing Siamese Neural Networks with EfficientNet-B0 architecture for similarity learning between dental radiographs. While trained on the DENTEX clinical dataset due to the classified nature of forensic data, this implementation demonstrates the feasibility of computer vision approaches in forensic odontology, achieving consistent feature extraction and similarity assessment. The proposed methodology addresses critical limitations in current forensic dental identification workflows and establishes a foundation for future development when appropriate forensic datasets become available.
