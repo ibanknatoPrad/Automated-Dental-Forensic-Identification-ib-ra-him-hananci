@@ -1,6 +1,6 @@
 # Automated Dental Forensic Identification: A Deep Learning Approach Using Siamese Neural Networks
 
-localt: 
+### localt: G:\Clones_github\ibanknatoPradAutomated-Dental-Forensic-Identification-ib-ra-him-hananci
 
 [<img width="2377" height="826" alt="image" src="https://github.com/user-attachments/assets/6f9eed8c-8bdb-43b9-9f4c-071fb5dc8dd0" />
 ](https://huggingface.co/datasets/ibrahimhamamci/DENTEX)
